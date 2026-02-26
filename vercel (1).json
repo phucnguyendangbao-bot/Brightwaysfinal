@@ -1,0 +1,33 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/index",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/page2",
+      "destination": "/page2.html"
+    },
+    {
+      "source": "/page2.html",
+      "destination": "/page2.html"
+    },
+    {
+      "source": "/page2/",
+      "destination": "/page2.html"
+    },
+    {
+      "source": "/index/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/index.html"
+    }
+  ]
+}
